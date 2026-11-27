@@ -1,0 +1,44 @@
+2026-11-27T05:24:48+00:00 ERROR Error getting remote inbox notification data feed
+2026-11-27T05:24:48+00:00 ERROR WP_Error Object
+(
+    [errors] => Array
+        (
+            [http_request_failed] => Array
+                (
+                    [0] => cURL error 6: Could not resolve: woocommerce.com (Could not contact DNS servers)
+                )
+
+        )
+
+    [error_data] => Array
+        (
+        )
+
+    [additional_data:protected] => Array
+        (
+        )
+
+)
+
+2026-11-27T05:24:48+00:00 ERROR Error getting remote inbox notification data feed
+2026-11-27T05:24:48+00:00 ERROR WP_Error Object
+(
+    [errors] => Array
+        (
+            [http_request_failed] => Array
+                (
+                    [0] => cURL error 6: Could not resolve: woocommerce.com (Could not contact DNS servers)
+                )
+
+        )
+
+    [error_data] => Array
+        (
+        )
+
+    [additional_data:protected] => Array
+        (
+        )
+
+)
+

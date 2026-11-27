@@ -1,0 +1,27 @@
+Here are login credentials:
+Admin Url: https://fb.new2new.com/wp-admin
+Admin Username: demo
+Admin Password: 12345678
+
+Step-by-step instructions:
+1 Log in to the wp-admin
+2 Go to WC Abandoned Cart > Settings
+3 Enter App ID and App Secret, click “Save Changes”, then click “Login Facebook” - this is “Facebook Login” button
+4 Confirm all the permissions
+5 Click “Save Changes”
+6 Go to a product page
+7 Check the checkbox, then click “Add to cart”
+8 Go to Facebook messenger to receive the reminder message after x time was set.
+
+
+Here are login credentials:
+Admin Url: https://fb.new2new.com/wp-admin
+Admin Username: demo
+Admin Password: 12345678
+
+Step-by-step instructions:
+1 Log in to website
+2 Go to single product page
+3 Check the checkbox
+4 Go to Facebook messenger to receive a message.
+
